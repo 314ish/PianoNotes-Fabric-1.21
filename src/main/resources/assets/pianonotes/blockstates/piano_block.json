@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "pianonotes:block/piano_block"
+    }
+  }
+}
